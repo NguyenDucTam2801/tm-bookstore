@@ -163,6 +163,11 @@ function generateRelatedBookCards(book) {
 
     relatedGridEl.innerHTML = '';
 
+    if (!relatedBooks.length) {
+        relatedGridEl.innerHTML = '<p style="color: var(--color-text-muted);">More recommendations will appear here soon.</p>';
+        return
+    }
+
     relatedBooks.forEach(relatedBook => {
         const card = document.createElement('a');
         card.className = 'book-detail-related-card';
@@ -182,9 +187,6 @@ function generateRelatedBookCards(book) {
         relatedGridEl.appendChild(card);
     });
 
-    if (!relatedBooks.length) {
-        relatedGridEl.innerHTML = '<p style="color: var(--color-text-muted);">More recommendations will appear here soon.</p>';
-    }
 }
 
 function getCartForCurrentSession() {
@@ -260,7 +262,7 @@ function renderBookDetail() {
         chipEl.textContent = 'Browse the catalog';
         descriptionEl.textContent = 'Return to the catalog to continue browsing the current collection.';
         coverEl.innerHTML = '';
-        addBtn.textContent = 'Return to catalog';
+        addBtn.textContent = 'Return to home page';
         addBtn.addEventListener('click', () => {
             window.location.href = 'index.html';
         });

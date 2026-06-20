@@ -291,7 +291,7 @@ label {
   justify-content: var(--layout-justify, flex-start);
   align-items: var(--layout-align, stretch);
   align-content: var(--layout-content, stretch);
-  gap: var(--layout-gap, 0);
+  gap: var(--layout-gap, 3);
   row-gap: var(--layout-row-gap, var(--layout-gap, 0));
   column-gap: var(--layout-column-gap, var(--layout-gap, 0));
 }

@@ -169,6 +169,10 @@ function bindCheckoutAction(cart) {
         placeOrderBtn.disabled = true;
         placeOrderBtn.textContent = 'Order placed';
         window.dispatchEvent(new CustomEvent('update-cart-badge-count', { detail: { count: 0 } }));
+        setTimeout(() => {
+            successPanel.hidden = true;
+            window.location.reload();
+        }, 3000);
     });
 }
 

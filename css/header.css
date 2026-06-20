@@ -30,7 +30,7 @@
 .cart-drawer {
   position: fixed;
   top: 0;
-  right: -420px;
+  right: -100%;
   width: 100%;
   max-width: 420px;
   height: 100vh;
