@@ -1,0 +1,327 @@
+/* ==========================================================================
+   PAGES & CO. AUTHENTICATION ARRANGEMENT STYLES (login.css)
+   ========================================================================== */
+
+/* Background Simulation Layer Positioning */
+.login-bg-simulation {
+  position: absolute;
+  top: 72px; /* Height of header */
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 72px);
+  overflow: hidden;
+  z-index: 1;
+  padding: 54px var(--spacing-md);
+}
+
+/* Background preview grid layout */
+.bg-simulation-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+  overflow: hidden;
+  opacity: 0.45; /* Dimmed background preview */
+  filter: blur(2px); /* Soft blur to push it into background */
+}
+
+.bg-sim-cover {
+  float: left;
+  width: 340px;
+  aspect-ratio: 2 / 3;
+  padding: 24px;
+  position: relative;
+}
+
+.bg-sim-cover-title {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 44px;
+  margin-bottom: 0;
+}
+
+.bg-sim-cover-author {
+  position: absolute;
+  left: 24px;
+  right: 24px;
+  bottom: 24px;
+  opacity: 0.8;
+}
+
+.bg-sim-details {
+  overflow: hidden;
+  padding-top: var(--spacing-md);
+  padding-left: var(--spacing-xl);
+}
+
+.bg-sim-tag {
+  margin-bottom: var(--spacing-xs);
+}
+
+.bg-sim-title {
+  margin-bottom: 24px;
+}
+
+.bg-sim-desc {
+  max-width: 500px;
+  line-height: 1.7;
+}
+
+/* Overlay Backdrop Alignment */
+.auth-overlay-backdrop {
+  position: fixed;
+  top: 72px;
+  left: 0;
+  width: 100%;
+  height: calc(100vh - 72px);
+  z-index: 10;
+}
+
+/* Modal Box Dimensions & Spacing */
+.login-modal-panel {
+  width: 100%;
+  max-width: 410px;
+  padding: 36px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: left;
+}
+
+/* Modal Close Button */
+.login-modal-close {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  display: block;
+}
+
+.login-modal-close svg {
+  width: 18px;
+  height: 18px;
+}
+
+/* Modal Logo Circle badge */
+.login-brand-badge {
+  width: 42px;
+  height: 42px;
+  display: block;
+  padding-bottom: 2px;
+  margin-bottom: 24px;
+  line-height: 40px;
+  text-align: center;
+}
+
+/* Titles and Descs margins */
+.login-modal-title {
+  margin-bottom: 8px;
+  letter-spacing: -0.2px;
+}
+
+.login-modal-desc {
+  margin-bottom: 28px;
+}
+
+/* Form group margins */
+.login-modal-panel .form-group {
+  margin-bottom: 20px;
+}
+
+/* Modal Form labels layout */
+.login-modal-panel label {
+  letter-spacing: 0.8px;
+  margin-bottom: 8px;
+}
+
+/* Modal Input field height and padding */
+.login-modal-panel .form-input {
+  padding: 0 14px;
+}
+
+/* Submit Button layout */
+.btn-login-submit {
+  border: none;
+  text-transform: none; /* Sentence case 'Sign in' */
+  width: 100%;
+  margin-top: 14px;
+  cursor: pointer;
+  display: block;
+}
+
+/* Register footer links spacing */
+.login-modal-footer-links {
+  text-align: center;
+  margin-top: 24px;
+}
+
+/* Forgot password right alignment */
+.forgot-password-link-wrapper {
+  text-align: right;
+  margin-top: -12px;
+  margin-bottom: 20px;
+}
+
+/* Reset password popup placement */
+.auth-reset-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   AUTHENTICATION CARD DECORATIVE OVERRIDES
+   ========================================================================== */
+
+/* Background Sim Color Decorations */
+.login-bg-simulation {
+  background-color: #dfdcd6; /* Soft warm gray base matching the screenshot */
+}
+
+.bg-sim-cover {
+  background-color: #4a5c50; /* Simulated green book cover "The Lighthouse Keeper" */
+  border-radius: var(--radius-sm);
+  color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.bg-sim-cover-title {
+  font-family: var(--font-serif);
+  font-size: 24px;
+}
+
+.bg-sim-cover-author {
+  font-size: 13px;
+}
+
+.bg-sim-tag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.bg-sim-title {
+  font-family: var(--font-serif);
+  font-size: 40px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.bg-sim-desc {
+  font-size: 15px;
+  color: #55504a;
+}
+
+/* Backdrop Dimming */
+.auth-overlay-backdrop {
+  background-color: rgba(220, 215, 205, 0.55); /* Dimming overlay matching screenshot tone */
+  backdrop-filter: blur(6px);
+  -webkit-backdrop-filter: blur(6px);
+}
+
+.auth-reset-overlay {
+  background-color: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+}
+
+/* Modal Card Decorations */
+.login-modal-panel {
+  background-color: var(--color-surface); /* Warm sand-cream */
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  border: var(--border-width) solid rgba(140, 59, 43, 0.05);
+}
+
+.login-modal-close {
+  color: var(--color-text-muted);
+}
+
+.login-modal-close:hover {
+  color: var(--color-primary);
+}
+
+.login-brand-badge {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-serif);
+  font-size: 24px;
+  font-weight: 600;
+  border-radius: 50%;
+}
+
+.login-modal-title {
+  font-family: var(--font-serif);
+  font-size: 26px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.login-modal-desc {
+  font-size: 13px;
+  color: var(--color-text-muted);
+}
+
+/* Form element override styling inside Login Modal Card */
+.login-modal-panel label {
+  font-size: 10px;
+  font-weight: 700;
+  color: #5b554d;
+}
+
+.login-modal-panel .form-input {
+  height: 44px;
+  background-color: #fcfbf9; /* Matching warm light input background */
+  border-color: #d8cebe;
+  border-radius: var(--radius-sm);
+  font-size: 14px;
+}
+
+.login-modal-panel .form-input:focus {
+  border-color: var(--color-primary);
+}
+
+.btn-login-submit {
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  font-weight: 600;
+  border-radius: var(--radius-pill); /* Pill shaped */
+  height: 46px;
+}
+
+.btn-login-submit:hover {
+  background-color: var(--color-primary-hover);
+}
+
+.login-modal-footer-links {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.login-modal-footer-links a {
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.login-modal-footer-links a:hover {
+  color: var(--color-primary-hover);
+}
+
+.forgot-password-link-wrapper a {
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.forgot-password-link-wrapper a:hover {
+  color: var(--color-primary);
+}

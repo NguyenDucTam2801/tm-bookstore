@@ -1,0 +1,533 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* ==========================================================================
+   PAGES & CO. GLOBAL DESIGN SYSTEM & VARIABLES
+   ========================================================================== */
+
+:root {
+  /* Color Palette */
+  --color-bg: #fcfbf9;
+  /* Soft warm off-white background */
+  --color-surface: #f5efe6;
+  /* Warm sand-cream card surface */
+  --color-primary: #8c3b2b;
+  /* Terracotta / Rust brand color */
+  --color-primary-hover: #733023;
+  /* Darker terracotta */
+  --color-text: #2c2c2c;
+  /* Charcoal text */
+  --color-text-muted: #6b665e;
+  /* Warm gray-brown for captions */
+  --color-border: #e0d9cd;
+  /* Warm light-gray border */
+  --color-white: #ffffff;
+  --color-dark: #202020;
+  --color-error: #b83232;
+  --color-gold: #dfa03e;
+
+  /* Typography */
+  --font-serif: 'Playfair Display', Georgia, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing Scale (based on clean proportions) */
+  --spacing-xs: 6px;
+  --spacing-sm: 12px;
+  --spacing-md: 24px;
+  --spacing-lg: 36px;
+  --spacing-xl: 48px;
+
+  /* Spacing Grid (multiples of 18px as layout grid helpers) */
+  --spacing-grid-1: 18px;
+  --spacing-grid-2: 36px;
+  --spacing-grid-3: 54px;
+
+  /* Borders & Radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+  --radius-pill: 50px;
+  --border-width: 1px;
+
+  --transition-speed: 0.2s;
+  --shadow-sm: 0 4px 10px rgba(140, 59, 43, 0.04);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* ==========================================================================
+   RESET & BASE STYLES
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* ==========================================================================
+   TYPOGRAPHY
+   ========================================================================== */
+
+h1,
+h2 {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.3;
+}
+
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-sans);
+  font-weight: 600;
+  color: var(--color-text);
+  line-height: 1.4;
+}
+
+p {
+  color: var(--color-text-muted);
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+  transition: color var(--transition-speed) ease;
+}
+
+a:hover {
+  color: var(--color-primary-hover);
+  text-decoration: underline;
+}
+
+label {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--color-text);
+  margin-bottom: var(--spacing-xs);
+}
+
+/* ==========================================================================
+   GENERAL BUTTONS
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  border: var(--border-width) solid var(--color-primary);
+  font-family: var(--font-sans);
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  width: 100%;
+  height: 44px;
+  transition: all var(--transition-speed) ease;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+}
+
+.btn:hover {
+  background-color: var(--color-primary-hover);
+  border-color: var(--color-primary-hover);
+  color: var(--color-white);
+  /* text-decoration: none; */
+}
+
+.btn:focus {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Pill Button Variant */
+.btn-pill {
+  border-radius: var(--radius-pill);
+  font-size: 14px;
+  height: 48px;
+}
+
+/* Secondary Button Variant */
+.btn-secondary {
+  background-color: transparent;
+  color: var(--color-text);
+  border-color: var(--color-border);
+}
+
+.btn-secondary:hover {
+  background-color: rgba(140, 59, 43, 0.05);
+  border-color: var(--color-primary);
+  color: var(--color-primary);
+}
+
+/* Text Button Variant */
+.btn-text-logout {
+  background: none;
+  border: none;
+  font-family: var(--font-sans);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: color var(--transition-speed);
+  font-weight: 600;
+}
+
+.btn-text-logout:hover {
+  color: var(--color-primary);
+  text-decoration: underline;
+}
+
+/* ==========================================================================
+   GENERAL INPUT FIELDS
+   ========================================================================== */
+
+.form-group {
+  margin-bottom: var(--spacing-sm);
+  width: 100%;
+  text-align: left;
+}
+
+.form-input-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  width: 100%;
+}
+
+.form-input {
+  width: 100%;
+  height: 42px;
+  padding: 0 14px;
+  border: var(--border-width) solid var(--color-border);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  color: var(--color-text);
+  background-color: var(--color-white);
+  transition: border-color var(--transition-speed) ease, box-shadow var(--transition-speed) ease;
+  border-radius: var(--radius-sm);
+}
+
+.form-input:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(140, 59, 43, 0.08);
+}
+
+.form-input::placeholder {
+  color: #b0aba4;
+}
+
+.form-input.is-invalid {
+  border-color: var(--color-error);
+}
+
+.form-error {
+  display: none;
+  font-size: 12px;
+  color: var(--color-error);
+  margin-top: 6px;
+  font-weight: 500;
+}
+
+.form-error.is-active {
+  display: block;
+}
+
+/* Password Toggle Eyeball */
+.password-toggle {
+  position: absolute;
+  right: 14px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+}
+
+.password-toggle svg {
+  width: 18px;
+  height: 18px;
+  fill: currentColor;
+}
+
+/* ==========================================================================
+   GENERAL LAYOUT UTILITIES
+   ========================================================================== */
+
+.container {
+  max-width: 90%;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+  width: 100%;
+}
+
+.d-flex {
+  display: flex;
+  flex-direction: var(--layout-direction, row);
+  flex-wrap: var(--layout-wrap, nowrap);
+  justify-content: var(--layout-justify, flex-start);
+  align-items: var(--layout-align, stretch);
+  align-content: var(--layout-content, stretch);
+  gap: var(--layout-gap, 0);
+  row-gap: var(--layout-row-gap, var(--layout-gap, 0));
+  column-gap: var(--layout-column-gap, var(--layout-gap, 0));
+}
+
+.d-grid {
+  display: grid;
+  grid-template-columns: var(--layout-columns, 1fr);
+  justify-content: var(--layout-justify, stretch);
+  align-items: var(--layout-align, stretch);
+  align-content: var(--layout-content, stretch);
+  gap: var(--layout-gap, 0);
+  row-gap: var(--layout-row-gap, var(--layout-gap, 0));
+  column-gap: var(--layout-column-gap, var(--layout-gap, 0));
+}
+
+.flex-row {
+  --layout-direction: row;
+}
+
+.flex-col {
+  --layout-direction: column;
+}
+
+.flex-wrap {
+  --layout-wrap: wrap;
+}
+
+.flex-nowrap {
+  --layout-wrap: nowrap;
+}
+
+.justify-start {
+  --layout-justify: flex-start;
+}
+
+.justify-end {
+  --layout-justify: flex-end;
+}
+
+.justify-center {
+  --layout-justify: center;
+}
+
+.justify-between {
+  --layout-justify: space-between;
+}
+
+.justify-around {
+  --layout-justify: space-around;
+}
+
+.justify-evenly {
+  --layout-justify: space-evenly;
+}
+
+.align-start {
+  --layout-align: flex-start;
+}
+
+.align-end {
+  --layout-align: flex-end;
+}
+
+.align-center {
+  --layout-align: center;
+}
+
+.align-stretch {
+  --layout-align: stretch;
+}
+
+.content-start {
+  --layout-content: flex-start;
+}
+
+.content-end {
+  --layout-content: flex-end;
+}
+
+.content-center {
+  --layout-content: center;
+}
+
+.content-between {
+  --layout-content: space-between;
+}
+
+.self-start {
+  align-self: flex-start;
+}
+
+.self-end {
+  align-self: flex-end;
+}
+
+.self-center {
+  align-self: center;
+}
+
+.self-stretch {
+  align-self: stretch;
+}
+
+.place-start {
+  place-items: start;
+}
+
+.place-center {
+  place-items: center;
+}
+
+.place-end {
+  place-items: end;
+}
+
+.place-stretch {
+  place-items: stretch;
+}
+
+.grid-cols-1 {
+  --layout-columns: repeat(1, minmax(0, 1fr));
+}
+
+.grid-cols-2 {
+  --layout-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-cols-3 {
+  --layout-columns: repeat(3, minmax(0, 1fr));
+}
+
+.grid-cols-4 {
+  --layout-columns: repeat(4, minmax(0, 1fr));
+}
+
+.grid-cols-auto-sm {
+  --layout-columns: repeat(auto-fit, minmax(160px, 1fr));
+}
+
+.grid-cols-auto-md {
+  --layout-columns: repeat(auto-fit, minmax(210px, 1fr));
+}
+
+.grid-cols-auto-lg {
+  --layout-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.gap-0 {
+  --layout-gap: 0;
+}
+
+.gap-xs {
+  --layout-gap: var(--spacing-xs);
+}
+
+.gap-sm {
+  --layout-gap: var(--spacing-sm);
+}
+
+.gap-md {
+  --layout-gap: var(--spacing-md);
+}
+
+.gap-lg {
+  --layout-gap: var(--spacing-lg);
+}
+
+.gap-xl {
+  --layout-gap: var(--spacing-xl);
+}
+
+.gap-x-0 {
+  --layout-column-gap: 0;
+}
+
+.gap-x-xs {
+  --layout-column-gap: var(--spacing-xs);
+}
+
+.gap-x-sm {
+  --layout-column-gap: var(--spacing-sm);
+}
+
+.gap-x-md {
+  --layout-column-gap: var(--spacing-md);
+}
+
+.gap-x-lg {
+  --layout-column-gap: var(--spacing-lg);
+}
+
+.gap-x-xl {
+  --layout-column-gap: var(--spacing-xl);
+}
+
+.gap-y-0 {
+  --layout-row-gap: 0;
+}
+
+.gap-y-xs {
+  --layout-row-gap: var(--spacing-xs);
+}
+
+.gap-y-sm {
+  --layout-row-gap: var(--spacing-sm);
+}
+
+.gap-y-md {
+  --layout-row-gap: var(--spacing-md);
+}
+
+.gap-y-lg {
+  --layout-row-gap: var(--spacing-lg);
+}
+
+.gap-y-xl {
+  --layout-row-gap: var(--spacing-xl);
+}
+
+/* ==========================================================================
+   BOOK DETAIL PAGE BASE STYLES
+   ========================================================================== */
+
+
+
+
+
+/* Responsive Layout */
+@media (max-width: 900px) {
+  .header-nav {
+    display: none;
+  }
+}
+
+@media (max-width: 600px) {
+  .header-search-wrapper {
+    display: none;
+  }
+}

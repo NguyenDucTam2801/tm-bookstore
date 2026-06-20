@@ -1,0 +1,297 @@
+/* ========================================================================== 
+   BOOK DETAIL PAGE STYLES
+   ========================================================================== */
+
+.book-detail-shell {
+  display: grid;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  gap: var(--spacing-xl);
+  align-items: start;
+}
+
+.book-detail-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-xs);
+  margin-bottom: var(--spacing-md);
+}
+
+.book-detail-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-lg);
+}
+
+.book-detail-specs {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--spacing-sm);
+  margin-top: var(--spacing-md);
+}
+
+.book-detail-spec-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px 16px;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-white);
+}
+
+.book-detail-related-section {
+  margin-top: var(--spacing-xl);
+}
+
+.book-detail-related-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+  gap: var(--spacing-md);
+}
+
+.book-detail-page {
+  padding: var(--spacing-xl) var(--spacing-md);
+}
+
+.book-detail-page [data-link="back"] {
+  display: inline-flex;
+  margin-bottom: var(--spacing-md);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-link="back"]:hover {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+.book-detail-page [data-crumb="breadcrumb"] {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: var(--spacing-md);
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-crumb="breadcrumb"] a {
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-crumb="breadcrumb"] a:hover {
+  color: var(--color-primary);
+}
+
+.book-detail-page [data-crumb="separator"] {
+  opacity: 0.55;
+}
+
+.book-detail-cover-wrap {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.book-detail-cover-wrap svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.book-detail-copy {
+  max-width: 640px;
+}
+
+.book-detail-page [data-text="eyebrow"] {
+  margin-bottom: var(--spacing-xs);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--color-primary);
+}
+
+.book-detail-page [data-heading="display"] {
+  margin-bottom: var(--spacing-xs);
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  line-height: 1.05;
+}
+
+.book-detail-page [data-text="subtle"] {
+  margin-bottom: var(--spacing-sm);
+  font-size: 16px;
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-stat="row"] {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+.book-detail-page [data-stat="rating"] {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.book-detail-page [data-stat="rating"]::before {
+  content: '★';
+  color: var(--color-gold);
+  font-size: 12px;
+}
+
+.book-detail-page [data-stat="meta"] {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-row="price"] {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: var(--spacing-sm);
+}
+
+.book-detail-page [data-text="price"] {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.book-detail-page [data-text="price-old"] {
+  font-size: 12px;
+  color: var(--color-text-muted);
+  text-decoration: line-through;
+}
+
+.book-detail-page [data-surface="chip"] {
+  display: inline-flex;
+  align-items: center;
+  min-height: 30px;
+  padding: 0 12px;
+  border-radius: var(--radius-pill);
+  border: var(--border-width) solid var(--color-border);
+  background-color: var(--color-white);
+  font-size: 12px;
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-spec="label"] {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-spec="value"] {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.book-detail-page [data-text="body"] {
+  max-width: 58ch;
+  margin-bottom: var(--spacing-lg);
+  font-size: 15px;
+  line-height: 1.8;
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-section-title="related"] {
+  margin-bottom: var(--spacing-md);
+  font-family: var(--font-serif);
+  font-size: 26px;
+  color: var(--color-text);
+}
+
+.book-detail-page [data-surface="related-card"] {
+  display: block;
+  padding: var(--spacing-sm);
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-sm);
+  background-color: var(--color-white);
+  box-shadow: var(--shadow-sm);
+  text-decoration: none;
+  color: inherit;
+  transition: transform var(--transition-speed) ease, box-shadow var(--transition-speed) ease, border-color var(--transition-speed) ease;
+}
+
+.book-detail-page [data-surface="related-card"]:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-md);
+  text-decoration: none;
+}
+
+.book-detail-page [data-surface="related-cover"] {
+  aspect-ratio: 2 / 3;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: var(--spacing-xs);
+}
+
+.book-detail-page [data-surface="related-cover"] svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.book-detail-page [data-text="related-title"] {
+  margin-bottom: 4px;
+  font-family: var(--font-serif);
+  font-size: 15px;
+  line-height: 1.2;
+  color: var(--color-text);
+}
+
+.book-detail-page [data-text="related-author"] {
+  margin-bottom: 6px;
+  font-size: 11px;
+  color: var(--color-text-muted);
+}
+
+.book-detail-page [data-text="related-meta"] {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  font-size: 11px;
+}
+
+.book-detail-page [data-text="related-price"] {
+  font-weight: 700;
+  color: var(--color-primary);
+}
+
+.book-detail-page [data-text="related-rating"] {
+  color: var(--color-gold);
+}
+
+@media (max-width: 900px) {
+  .book-detail-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .book-detail-specs {
+    grid-template-columns: 1fr;
+  }
+
+  .book-detail-copy {
+    max-width: none;
+  }
+
+  .book-detail-related-grid {
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  }
+}

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Browse our curated selection of art, design, literature, and fiction at Pages & Co. Bookstore.">
+  <title>Catalog – Pages & Co.</title>
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/catalog.css">
+</head>
+
+<body>
+
+  <!-- Reusable Header Placeholder -->
+  <div id="site-header-placeholder"></div>
+
+  <!-- Storefront Page Content -->
+  <main class="container catalog-section">
+    <div class="catalog-layout">
+
+      <!-- Sidebar Filters -->
+      <aside class="filters-sidebar">
+        <div class="filter-group">
+          <h3 class="filter-title">Collections</h3>
+          <ul class="filter-list">
+            <li class="filter-item">
+              <button class="filter-btn is-active" data-category="all">All Books</button>
+            </li>
+            <li class="filter-item">
+              <button class="filter-btn" data-category="design">Design & Architecture</button>
+            </li>
+            <li class="filter-item">
+              <button class="filter-btn" data-category="art">Art & Photography</button>
+            </li>
+            <li class="filter-item">
+              <button class="filter-btn" data-category="literature">Literature & Poetry</button>
+            </li>
+            <li class="filter-item">
+              <button class="filter-btn" data-category="fiction">Fiction</button>
+            </li>
+            <li class="filter-item">
+              <button class="filter-btn" data-category="non-fiction">Non-Fiction</button>
+            </li>
+          </ul>
+        </div>
+      </aside>
+
+      <!-- Main Bookstore Catalog Content -->
+      <section class="catalog-content">
+        <!-- Control Header (Sort + Results Stats) -->
+        <div class="catalog-header">
+          <!-- Empty space or results counter to push sort selection right -->
+          <div class="catalog-results-stats" id="results-count"
+            style="font-size: 13px; color: var(--color-text-muted); font-weight: 500;">
+            Showing all items
+          </div>
+
+          <div class="sort-wrapper">
+            <select id="book-sort" aria-label="Sort books by">
+              <option value="featured">Sort: Featured</option>
+              <option value="title-asc">Alphabetical: A-Z</option>
+              <option value="title-desc">Alphabetical: Z-A</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Dynamic Grid of Book Cards -->
+        <div class="books-grid" id="books-grid">
+          <!-- Dynamically populated via store.js -->
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Sliding Shopping Cart Drawer -->
+
+
+  <!-- Reusable Footer Placeholder -->
+  <div id="site-footer-placeholder"></div>
+
+  <!-- Component Scripts -->
+  <script src="js/components/Header.js"></script>
+  <script src="js/components/Footer.js"></script>
+  <!-- Store Logic -->
+  <script type="module" src="js/book-list.js"></script>
+</body>
+
+</html>

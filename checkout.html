@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Complete your Pages & Co. order and review your bag before checkout.">
+    <title>Checkout - Pages & Co.</title>
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+
+<body>
+    <div id="site-header-placeholder"></div>
+
+    <main class="checkout-page">
+        <section class="container checkout-hero">
+            <p class="checkout-crumbs">Home / Bag / Checkout</p>
+            <div class="checkout-page-head">
+                <div>
+                    <p class="checkout-eyebrow">Secure checkout</p>
+                    <h1>Your order</h1>
+                </div>
+                <a class="checkout-back-link" href="book-list.html">Return to shopping</a>
+            </div>
+        </section>
+
+        <section class="container checkout-layout">
+            <div class="checkout-main">
+                <section class="checkout-panel checkout-form-panel">
+                    <h2>Shipping details</h2>
+                    <form class="checkout-form" id="checkout-form">
+                        <div class="checkout-grid">
+                            <label class="form-group">
+                                Full name
+                                <input class="form-input" type="text" placeholder="Avery Collins" required>
+                            </label>
+                            <label class="form-group">
+                                Email
+                                <input class="form-input" type="email" placeholder="avery@example.com" required>
+                            </label>
+                        </div>
+                        <label class="form-group">
+                            Address
+                            <input class="form-input" type="text" placeholder="123 Paper Street" required>
+                        </label>
+                        <div class="checkout-grid">
+                            <label class="form-group">
+                                City
+                                <input class="form-input" type="text" placeholder="Brooklyn" required>
+                            </label>
+                            <label class="form-group">
+                                Postal code
+                                <input class="form-input" type="text" placeholder="11201" required>
+                            </label>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="checkout-panel checkout-items-panel">
+                    <div class="checkout-panel-head">
+                        <h2>Bag summary</h2>
+                        <span id="checkout-item-count">0 items</span>
+                    </div>
+                    <div id="checkout-items" class="checkout-items"></div>
+                </section>
+            </div>
+
+            <aside class="checkout-sidebar">
+                <section class="checkout-panel checkout-summary-panel">
+                    <h2>Order summary</h2>
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <strong id="checkout-subtotal">$0.00</strong>
+                    </div>
+                    <div class="summary-row">
+                        <span>Shipping</span>
+                        <strong id="checkout-shipping">Free</strong>
+                    </div>
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <strong id="checkout-total">$0.00</strong>
+                    </div>
+                    <button type="button" class="btn btn-pill checkout-submit" id="place-order-btn">Checkout</button>
+                    <p class="checkout-note">By placing your order, you agree to our shipping and returns policy.</p>
+                </section>
+
+                <section class="checkout-success-panel" id="checkout-success-panel" aria-live="polite" hidden>
+                    <div class="success-badge">Order complete</div>
+                    <h2>Successfully placed</h2>
+                    <p>Thanks for shopping with Pages & Co. Your order is confirmed and on its way to being prepared.
+                    </p>
+                    <a class="btn btn-pill" href="index.html">Continue browsing</a>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <div id="site-footer-placeholder"></div>
+
+    <script src="js/components/Header.js"></script>
+    <script src="js/components/Footer.js"></script>
+    <script type="module" src="js/checkout.js"></script>
+</body>
+
+</html>

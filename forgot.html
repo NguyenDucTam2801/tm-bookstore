@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Reset your Pages & Co. account password.">
+  <title>Reset Password – Pages & Co.</title>
+  <link rel="stylesheet" href="css/general.css">
+  <link rel="stylesheet" href="css/header.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/login.css">
+</head>
+
+<body>
+
+  <!-- Reusable Header Placeholder -->
+  <div id="site-header-placeholder"></div>
+
+  <!-- Background Simulation (Detail Page of 'The Lighthouse Keeper') -->
+  <div class="login-bg-simulation">
+    <div class="bg-simulation-content">
+      <!-- Simulated Book Cover -->
+      <div class="bg-sim-cover">
+        <h3 class="bg-sim-cover-title">The Lighthouse Keeper</h3>
+        <span class="bg-sim-cover-author">Mara Wilson</span>
+      </div>
+
+      <!-- Simulated Book Details -->
+      <div class="bg-sim-details">
+        <span class="bg-sim-tag">Fiction</span>
+        <h1 class="bg-sim-title">The Lighthouse Keeper</h1>
+        <p class="bg-sim-desc">
+          Follow the captivating journey of a solitary keeper maintaining a remote light station.
+          A story of isolation, duty, and keeping a light burning for someone who might never return.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Active Blurring Overlay Backdrop (Centered modal) -->
+  <div class="auth-overlay-backdrop">
+    <!-- Centered Modal Panel -->
+    <div class="login-modal-panel">
+      <!-- Close Button "X" -->
+      <a href="login.html" class="login-modal-close" aria-label="Close panel">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+          stroke-linejoin="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line>
+          <line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </a>
+
+      <!-- Circular Badge "P" -->
+      <div class="login-brand-badge">P</div>
+
+      <!-- Forgot Password Section -->
+      <div id="auth-forgot-section">
+        <h2 class="login-modal-title">Reset password</h2>
+        <p class="login-modal-desc">Enter your email and we'll send you a password reset link.</p>
+
+        <form id="forgot-password-form" novalidate>
+          <!-- Email Input -->
+          <div class="form-group">
+            <label for="forgot-email">Email</label>
+            <div class="form-input-wrapper">
+              <input type="email" id="forgot-email" class="form-input" placeholder="you@example.com" required>
+            </div>
+            <span class="form-error" id="forgot-email-error">Please enter a valid email address.</span>
+          </div>
+
+          <!-- Submit Button -->
+          <button type="submit" class="btn-login-submit" id="forgot-submit-btn">Reset password</button>
+
+          <!-- Modal Footer links -->
+          <div class="login-modal-footer-links">
+            Remember your password? <a href="login.html" id="go-to-login-link">Sign in</a>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Reusable Footer Placeholder -->
+  <div id="site-footer-placeholder"></div>
+
+  <!-- Component Scripts -->
+  <script src="js/components/Header.js"></script>
+  <script src="js/components/Footer.js"></script>
+  <!-- Authentication Logic -->
+  <script src="js/auth.js"></script>
+</body>
+
+</html>

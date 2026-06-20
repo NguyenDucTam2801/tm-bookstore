@@ -1,0 +1,52 @@
+/* ==========================================================================
+   REUSABLE FOOTER UI
+   ========================================================================== */
+
+.site-footer {
+  border-top: var(--border-width) solid var(--color-border);
+  background-color: var(--color-bg);
+  padding: var(--spacing-lg) 0;
+  margin-top: var(--spacing-xl);
+  width: 100%;
+}
+
+.footer-container {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 var(--spacing-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.footer-brand {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-xs);
+}
+
+.footer-logo-circle {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--color-primary);
+  color: var(--color-white);
+  font-family: var(--font-serif);
+  font-size: 14px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.footer-logo-text {
+  font-family: var(--font-serif);
+  font-size: 15px;
+  color: var(--color-text-muted);
+}
+
+.footer-copyright {
+  font-size: 12px;
+  color: var(--color-text-muted);
+}

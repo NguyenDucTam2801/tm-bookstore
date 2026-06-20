@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Pages & Co. is a curated bookstore for fiction, design, art, and thoughtful non-fiction. Browse featured titles and shop the full collection.">
+    <title>Pages & Co. - Curated Bookstore</title>
+    <link rel="stylesheet" href="css/general.css">
+    <link rel="stylesheet" href="css/header.css">
+    <link rel="stylesheet" href="css/footer.css">
+    <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+    <div id="site-header-placeholder"></div>
+
+    <main class="home-page">
+        <section class="container home-hero">
+            <div class="home-hero-panel">
+                <div class="home-hero-copy">
+                    <p class="section-eyebrow">Staff favourites</p>
+                    <h1 class="home-hero-title">The shelves we keep coming back to</h1>
+                    <p class="home-hero-lede">
+                        Pages & Co. curates fiction, design, art, poetry, and non-fiction that earns a permanent place
+                        on the
+                        shelf. Explore the collection or jump straight into the most-loved titles.
+                    </p>
+                    <div class="home-hero-actions">
+                        <a class="btn btn-pill home-cta" href="book-list.html">Browse all books</a>
+                        <a class="btn btn-secondary btn-pill home-cta-secondary" href="#featured">See featured
+                            titles</a>
+                    </div>
+                    <div class="home-hero-metrics" aria-label="Store highlights">
+                        <span class="home-metric">400+ curated titles</span>
+                        <span class="home-metric">Independent bookstore</span>
+                        <span class="home-metric">Free shipping over $35</span>
+                    </div>
+                </div>
+
+                <div class="home-hero-visual" aria-hidden="true">
+                    <div class="home-book-stack home-book-stack--green">
+                        <img data-book-cover-id="1" alt="The Lighthouse Keeper cover art">
+                    </div>
+                    <div class="home-book-stack home-book-stack--blue">
+                        <img data-book-cover-id="3" alt="The Monocle Guide to Better Living cover art">
+                    </div>
+                    <div class="home-book-stack home-book-stack--plum">
+                        <img data-book-cover-id="6" alt="Selected Poems of Rainer Maria Rilke cover art">
+                    </div>
+                    <div class="home-book-stack home-book-stack--gold">
+                        <img data-book-cover-id="8" alt="The Great Gatsby cover art">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="container home-section" aria-labelledby="genre-title">
+            <div class="section-head d-flex justify-between align-center gap-md">
+                <div>
+                    <p class="section-eyebrow">Find your shelf</p>
+                    <h2 class="section-title" id="genre-title">Browse by genre</h2>
+                </div>
+                <a class="section-link" href="book-list.html">View all books</a>
+            </div>
+
+            <div class="d-grid grid-cols-3 grid-cols-auto-sm gap-md genre-grid">
+                <a class="genre-card d-flex flex-col justify-between genre-card--fiction" href="book-list.html"
+                    data-home-category="fiction">
+                    <strong>Fiction</strong>
+                    <span>3 titles</span>
+                </a>
+                <a class="genre-card d-flex flex-col justify-between genre-card--mystery" href="book-list.html"
+                    data-home-category="design">
+                    <strong>Design</strong>
+                    <span>2 titles</span>
+                </a>
+                <a class="genre-card d-flex flex-col justify-between genre-card--sci-fi" href="book-list.html"
+                    data-home-category="art">
+                    <strong>Art</strong>
+                    <span>2 titles</span>
+                </a>
+                <a class="genre-card d-flex flex-col justify-between genre-card--poetry" href="book-list.html"
+                    data-home-category="literature">
+                    <strong>Poetry</strong>
+                    <span>2 titles</span>
+                </a>
+                <!-- <a class="genre-card d-flex flex-col justify-between genre-card--children" href="book-list.html"
+                    data-home-category="children">
+                    <strong>Children</strong>
+                    <span>2 titles</span>
+                </a> -->
+                <a class="genre-card d-flex flex-col justify-between genre-card--non-fiction" href="book-list.html"
+                    data-home-category="non-fiction">
+                    <strong>Non-fiction</strong>
+                    <span>2 titles</span>
+                </a>
+            </div>
+        </section>
+
+        <section class="container home-section" id="featured" aria-labelledby="featured-title">
+            <div class="section-head d-flex justify-between align-center gap-md">
+                <div>
+                    <p class="section-eyebrow">Editor's picks</p>
+                    <h2 class="section-title" id="featured-title">Featured this month</h2>
+                </div>
+                <a class="section-link" href="book-list.html">View all</a>
+            </div>
+
+            <div class="d-grid grid-cols-auto-md gap-md book-grid">
+                <a class="home-book-card" href="book-detail.html?id=1">
+                    <div class="home-book-cover cover-green">
+                        <img data-book-cover-id="1" alt="The Lighthouse Keeper cover art">
+                    </div>
+                    <div class="d-flex flex-row justify-between align-center ">
+                        <span>The Lighthouse Keeper</span>
+                        <span class="home-book-price">$24.50</span>
+                    </div>
+                </a>
+
+                <a class="home-book-card" href="book-detail.html?id=3">
+                    <div class="home-book-cover cover-blue">
+                        <img data-book-cover-id="3" alt="The Monocle Guide to Better Living cover art">
+                    </div>
+                    <div class="d-flex flex-row justify-between align-center ">
+                        <span>The Monocle Guide</span>
+                        <span class="home-book-price">$40.00</span>
+                    </div>
+                </a>
+
+                <a class="home-book-card" href="book-detail.html?id=6">
+                    <div class="home-book-cover cover-plum">
+                        <img data-book-cover-id="6" alt="Selected Poems of Rainer Maria Rilke cover art">
+                    </div>
+                    <div class="d-flex flex-row justify-between align-center ">
+                        <span>Selected Poems</span>
+                        <span class="home-book-price">$22.00</span>
+                    </div>
+                </a>
+
+                <a class="home-book-card" href="book-detail.html?id=8">
+                    <div class="home-book-cover cover-dark">
+                        <img data-book-cover-id="8" alt="The Great Gatsby cover art">
+                    </div>
+                    <div class="d-flex flex-row justify-between align-center ">
+                        <span>The Great Gatsby</span>
+                        <span class="home-book-price">$15.00</span>
+                    </div>
+                </a>
+
+                <a class="home-book-card" href="book-detail.html?id=9">
+                    <div class="home-book-cover cover-cream">
+                        <img data-book-cover-id="9" alt="Sapiens: A Brief History of Humankind cover art">
+                    </div>
+                    <div class="d-flex flex-row justify-between align-center ">
+                        <span>Sapiens</span>
+                        <span class="home-book-price">$25.99</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="container home-banner" aria-label="Membership promotion">
+            <div class="home-banner-copy">
+                <p class="section-eyebrow">The reading room</p>
+                <h2>Free shipping on every order over $35</h2>
+                <p>Join for monthly recommendations, first access to new arrivals, and a quieter way to discover your
+                    next read.</p>
+            </div>
+            <a class="btn btn-pill home-banner-cta" href="book-list.html">Join free</a>
+        </section>
+
+        <section class="container home-section" aria-labelledby="bestsellers-title">
+            <div class="section-head d-flex justify-between align-center gap-md">
+                <div>
+                    <p class="section-eyebrow">Most loved</p>
+                    <h2 class="section-title" id="bestsellers-title">Bestsellers</h2>
+                </div>
+                <a class="section-link" href="book-list.html">View all</a>
+            </div>
+
+            <div class="d-grid grid-cols-2 grid-cols-auto-sm gap-md mini-card-grid">
+                <a class="mini-book-card" href="book-detail.html?id=1">
+                    <div class="mini-cover cover-green">
+                        <img data-book-cover-id="1" alt="The Lighthouse Keeper cover art">
+                    </div>
+                    <div class="d-flex flex-col justify-between">
+                        <div>
+                            <h3>The Lighthouse Keeper</h3>
+                            <p>Quiet, atmospheric fiction with a strong sense of place.</p>
+                        </div>
+                        <div class="mini-meta">
+                            <span class="home-book-price">$24.50</span>
+                            <span class="mini-rating">4.8</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="mini-book-card" href="book-detail.html?id=9">
+                    <div class="mini-cover cover-cream">
+                        <img data-book-cover-id="9" alt="Sapiens: A Brief History of Humankind cover art">
+                    </div>
+                    <div class="d-flex flex-col justify-between">
+                        <div>
+                            <h3>Sapiens: A Brief History of Humankind</h3>
+                            <p>Wide-ranging non-fiction for curious readers.</p>
+                        </div>
+                        <div class="mini-meta">
+                            <span class="home-book-price">$25.99</span>
+                            <span class="mini-rating">4.9</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="mini-book-card" href="book-detail.html?id=3">
+                    <div class="mini-cover cover-blue">
+                        <img data-book-cover-id="3" alt="The Monocle Guide to Better Living cover art">
+                    </div>
+                    <div class="d-flex flex-col justify-between">
+                        <div>
+                            <h3>The Monocle Guide to Better Living</h3>
+                            <p>Design thinking, travel notes, and the art of living well.</p>
+                        </div>
+                        <div class="mini-meta">
+                            <span class="home-book-price">$40.00</span>
+                            <span class="mini-rating">4.7</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="mini-book-card" href="book-detail.html?id=8">
+                    <div class="mini-cover cover-dark">
+                        <img data-book-cover-id="8" alt="The Great Gatsby cover art">
+                    </div>
+                    <div class="d-flex flex-col justify-between">
+                        <div>
+                            <h3>The Great Gatsby</h3>
+                            <p>Classic fiction presented as a moody collector's favorite.</p>
+                        </div>
+                        <div class="mini-meta">
+                            <span class="home-book-price">$15.00</span>
+                            <span class="mini-rating">4.8</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="container home-section" aria-labelledby="arrivals-title">
+            <div class="section-head d-flex justify-between align-center gap-md">
+                <div>
+                    <p class="section-eyebrow">Hot off the press</p>
+                    <h2 class="section-title" id="arrivals-title">New arrivals</h2>
+                </div>
+                <a class="section-link" href="book-list.html">View all</a>
+            </div>
+
+            <div class="d-grid grid-cols-2 grid-cols-auto-sm gap-md mini-card-grid">
+                <a class="mini-book-card" href="book-detail.html?id=6">
+                    <div class="mini-cover cover-plum">
+                        <img data-book-cover-id="6" alt="Selected Poems of Rainer Maria Rilke cover art">
+                    </div>
+                    <div class="d-flex flex-col justify-between">
+                        <div>
+                            <h3>Selected Poems of Rainer Maria Rilke</h3>
+                            <p>A slim, elegant edition for the poetry shelf.</p>
+                        </div>
+                        <div class="mini-meta">
+                            <span class="home-book-price">$22.00</span>
+                            <span class="mini-rating">4.8</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="mini-book-card" href="book-detail.html?id=10">
+                    <div class="mini-cover cover-brown">
+                        <img data-book-cover-id="10" alt="The Design of Everyday Things cover art">
+                    </div>
+                    <div class="d-flex flex-col justify-between">
+                        <div>
+                            <h3>The Design of Everyday Things</h3>
+                            <p>A practical classic on how good design quietly works.</p>
+                        </div>
+                        <div class="mini-meta">
+                            <span class="home-book-price">$19.95</span>
+                            <span class="mini-rating">4.7</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="mini-book-card" href="book-detail.html?id=4">
+                    <div class="mini-cover cover-blue">
+                        <img data-book-cover-id="4" alt="Andy Warhol: From A to B and Back Again cover art">
+                    </div>
+                    <div class="d-flex flex-col justify-between">
+                        <div>
+                            <h3>Andy Warhol: From A to B and Back Again</h3>
+                            <p>A bright, bold title for readers who prefer visual culture.</p>
+                        </div>
+                        <div class="mini-meta">
+                            <span class="home-book-price">$75.00</span>
+                            <span class="mini-rating">4.6</span>
+                        </div>
+                    </div>
+                </a>
+
+                <a class="mini-book-card" href="book-detail.html?id=2">
+                    <div class="mini-cover cover-gold">
+                        <img data-book-cover-id="2" alt="Less and More: The Design Ethos of Dieter Rams cover art">
+                    </div>
+                    <div class="d-flex flex-col justify-between">
+                        <div>
+                            <h3>Less and More: The Design Ethos of Dieter Rams</h3>
+                            <p>Clean lines, careful thinking, and an essential design reference.</p>
+                        </div>
+                        <div class="mini-meta">
+                            <span class="home-book-price">$65.00</span>
+                            <span class="mini-rating">4.9</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <div id="site-footer-placeholder"></div>
+
+    <script src="js/components/Header.js"></script>
+    <script src="js/components/Footer.js"></script>
+    <script src="js/index.js" type="module"></script>
+</body>
+
+</html>
